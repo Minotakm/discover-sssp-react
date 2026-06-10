@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Standard solid-state pseudopotentials (SSSP)",
+  "short_name": "SSSP",
+  "description": "SSSP is a project that provides a curated library of pseudopotentials for solid-state calculations, ensuring high accuracy and efficiency in computational materials science.",
+  "developer": {
+    "name": "Materials Cloud Team",
+    "url": "https://github.com/orgs/materialscloud-org/teams/developers"
+  },
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/png"
+    }
+  ]
+}
